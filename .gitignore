@@ -1,0 +1,5 @@
+/dist/
+/*.jpeg
+/inspection-sheet.jpg
+/.vercel/
+.env*

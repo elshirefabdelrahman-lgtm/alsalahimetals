@@ -1,0 +1,425 @@
+[
+  {
+    "source": "حداد مكة  (1).jpeg",
+    "path": "assets/images/مظلات/الصلاحي-مظلة-سيارات-بإطار-أسود-01.webp",
+    "category": "مظلات",
+    "alt": "مظلة سيارات بإطار أسود",
+    "width": 1440,
+    "height": 1080,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (7).jpeg",
+    "path": "assets/images/مظلات/الصلاحي-مظلة-جانبية-على-واجهة-منزل-07.webp",
+    "category": "مظلات",
+    "alt": "مظلة جانبية على واجهة منزل",
+    "width": 960,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (8).jpeg",
+    "path": "assets/images/مظلات/الصلاحي-مظلة-سيارات-بأعمدة-بيضاء-08.webp",
+    "category": "مظلات",
+    "alt": "مظلة سيارات بأعمدة بيضاء",
+    "width": 1008,
+    "height": 756,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (9).jpeg",
+    "path": "assets/images/مظلات/الصلاحي-مظلة-مدخل-بحوامل-مزخرفة-09.webp",
+    "category": "مظلات",
+    "alt": "مظلة مدخل بحوامل مزخرفة",
+    "width": 754,
+    "height": 700,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (6).jpeg",
+    "path": "assets/images/برجولات/الصلاحي-برجولة-قائمة-بأعمدة-معدنية-06.webp",
+    "category": "برجولات",
+    "alt": "برجولة قائمة بأعمدة معدنية",
+    "width": 1440,
+    "height": 1080,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (16).jpeg",
+    "path": "assets/images/برجولات/الصلاحي-هيكل-برجولة-فوق-فناء-16.webp",
+    "category": "برجولات",
+    "alt": "هيكل برجولة فوق فناء",
+    "width": 1024,
+    "height": 1024,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (10).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-سياج-أسود-بقضبان-رأسية-10.webp",
+    "category": "سواتر",
+    "alt": "سياج أسود بقضبان رأسية",
+    "width": 768,
+    "height": 1024,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (11).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-ساتر-بشرائح-أفقية-بلون-خشبي-11.webp",
+    "category": "سواتر",
+    "alt": "ساتر بشرائح أفقية بلون خشبي",
+    "width": 900,
+    "height": 1186,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (12).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-ساتر-معدني-بشرائح-متداخلة-12.webp",
+    "category": "سواتر",
+    "alt": "ساتر معدني بشرائح متداخلة",
+    "width": 800,
+    "height": 700,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (13).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-تجميعة-تصاميم-سواتر-زخرفية-13.webp",
+    "category": "سواتر",
+    "alt": "تجميعة تصاميم سواتر زخرفية",
+    "width": 800,
+    "height": 800,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (14).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-ساتر-أسود-مثبت-فوق-سور-14.webp",
+    "category": "سواتر",
+    "alt": "ساتر أسود مثبت فوق سور",
+    "width": 720,
+    "height": 720,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (15).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-سياج-حديقة-بألواح-زخرفية-15.webp",
+    "category": "سواتر",
+    "alt": "سياج حديقة بألواح زخرفية",
+    "width": 960,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (17).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-ساتر-أسود-بشرائح-أفقية-17.webp",
+    "category": "سواتر",
+    "alt": "ساتر أسود بشرائح أفقية",
+    "width": 800,
+    "height": 800,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (23).jpeg",
+    "path": "assets/images/سواتر/الصلاحي-سياج-مزخرف-على-امتداد-حديقة-23.webp",
+    "category": "سواتر",
+    "alt": "سياج مزخرف على امتداد حديقة",
+    "width": 960,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (5).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شباك-حديد-بقوس-وزخارف-05.webp",
+    "category": "شبابيك",
+    "alt": "شباك حديد بقوس وزخارف",
+    "width": 1080,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (18).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شبك-شباك-بشرائح-أفقية-18.webp",
+    "category": "شبابيك",
+    "alt": "شبك شباك بشرائح أفقية",
+    "width": 720,
+    "height": 1221,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (19).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شبك-نافذة-بزخارف-نباتية-19.webp",
+    "category": "شبابيك",
+    "alt": "شبك نافذة بزخارف نباتية",
+    "width": 561,
+    "height": 560,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (20).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-حماية-شباك-بقضبان-رأسية-20.webp",
+    "category": "شبابيك",
+    "alt": "حماية شباك بقضبان رأسية",
+    "width": 1080,
+    "height": 1080,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (21).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-حماية-شباك-بقضبان-أفقية-21.webp",
+    "category": "شبابيك",
+    "alt": "حماية شباك بقضبان أفقية",
+    "width": 1113,
+    "height": 1280,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (22).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شبك-نافذة-بزخارف-متناظرة-22.webp",
+    "category": "شبابيك",
+    "alt": "شبك نافذة بزخارف متناظرة",
+    "width": 1024,
+    "height": 572,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (24).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-حماية-نافذة-بخطوط-هندسية-24.webp",
+    "category": "شبابيك",
+    "alt": "حماية نافذة بخطوط هندسية",
+    "width": 700,
+    "height": 700,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (25).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شباك-بقضبان-أفقية-وزخرفة-جانبية-25.webp",
+    "category": "شبابيك",
+    "alt": "شباك بقضبان أفقية وزخرفة جانبية",
+    "width": 700,
+    "height": 772,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (26).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شبك-نافذة-بأشكال-هندسية-26.webp",
+    "category": "شبابيك",
+    "alt": "شبك نافذة بأشكال هندسية",
+    "width": 1200,
+    "height": 900,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (32).jpeg",
+    "path": "assets/images/شبابيك/الصلاحي-شباك-بحماية-بيضاء-مزخرفة-32.webp",
+    "category": "شبابيك",
+    "alt": "شباك بحماية بيضاء مزخرفة",
+    "width": 1080,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (2).jpeg",
+    "path": "assets/images/سلالم-ودرابزين/الصلاحي-درابزين-مزخرف-على-سلم-حجري-02.webp",
+    "category": "سلالم-ودرابزين",
+    "alt": "درابزين مزخرف على سلم حجري",
+    "width": 1080,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (3).jpeg",
+    "path": "assets/images/سلالم-ودرابزين/الصلاحي-سلم-معدني-خارجي-مع-بسطة-03.webp",
+    "category": "سلالم-ودرابزين",
+    "alt": "سلم معدني خارجي مع بسطة",
+    "width": 1080,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (27).jpeg",
+    "path": "assets/images/سلالم-ودرابزين/الصلاحي-درابزين-خارجي-بزخرفة-هندسية-27.webp",
+    "category": "سلالم-ودرابزين",
+    "alt": "درابزين خارجي بزخرفة هندسية",
+    "width": 960,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (28).jpeg",
+    "path": "assets/images/سلالم-ودرابزين/الصلاحي-درابزين-أسود-بلوحات-مفرغة-28.webp",
+    "category": "سلالم-ودرابزين",
+    "alt": "درابزين أسود بلوحات مفرغة",
+    "width": 556,
+    "height": 560,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (29).jpeg",
+    "path": "assets/images/سلالم-ودرابزين/الصلاحي-درابزين-داخلي-بقضبان-أفقية-29.webp",
+    "category": "سلالم-ودرابزين",
+    "alt": "درابزين داخلي بقضبان أفقية",
+    "width": 1104,
+    "height": 1104,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (4).jpeg",
+    "path": "assets/images/مراجعة/الصلاحي-إطار-معدني-مسطح-بشبك-04.webp",
+    "category": "مراجعة",
+    "alt": "إطار معدني مسطح بشبك",
+    "width": 1440,
+    "height": 1080,
+    "ready": false
+  },
+  {
+    "source": "حداد مكة (2).jpeg",
+    "path": "assets/images/مراجعة/الصلاحي-مجموعة-نماذج-أبواب-داخلية-42.webp",
+    "category": "مراجعة",
+    "alt": "مجموعة نماذج أبواب داخلية",
+    "width": 660,
+    "height": 464,
+    "ready": false
+  },
+  {
+    "source": "حداد مكة (4).jpeg",
+    "path": "assets/images/مراجعة/الصلاحي-أبواب-داخلية-بتشطيبات-متباينة-44.webp",
+    "category": "مراجعة",
+    "alt": "أبواب داخلية بتشطيبات متباينة",
+    "width": 702,
+    "height": 529,
+    "ready": false
+  },
+  {
+    "source": "حداد مكة (5).jpeg",
+    "path": "assets/images/مراجعة/الصلاحي-باب-داخلي-بتشطيب-خشبي-45.webp",
+    "category": "مراجعة",
+    "alt": "باب داخلي بتشطيب خشبي",
+    "width": 800,
+    "height": 794,
+    "ready": false
+  },
+  {
+    "source": "حداد مكة  (30).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-بوابة-مدخل-طويلة-بلوح-زخرفي-30.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "بوابة مدخل طويلة بلوح زخرفي",
+    "width": 960,
+    "height": 1280,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (31).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-بوابة-مدخل-عريضة-بألواح-مفرغة-31.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "بوابة مدخل عريضة بألواح مفرغة",
+    "width": 1400,
+    "height": 933,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (33).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-باب-مزدوج-بلوحات-زخرفية-بيضاء-33.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "باب مزدوج بلوحات زخرفية بيضاء",
+    "width": 1000,
+    "height": 1000,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (34).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-باب-مدخل-مفرد-بزخرفة-شبكية-34.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "باب مدخل مفرد بزخرفة شبكية",
+    "width": 804,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (35).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-بوابة-مزدوجة-سوداء-بزخارف-نباتية-35.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "بوابة مزدوجة سوداء بزخارف نباتية",
+    "width": 1122,
+    "height": 1402,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (36).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-بوابة-مزدوجة-بزخرفة-دائرية-36.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "بوابة مزدوجة بزخرفة دائرية",
+    "width": 1228,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (37).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-باب-مفرد-بشبكة-زخرفية-37.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "باب مفرد بشبكة زخرفية",
+    "width": 1440,
+    "height": 1440,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة (3).jpeg",
+    "path": "assets/images/أبواب-وبوابات/الصلاحي-باب-أسود-بخطوط-هندسية-ذهبية-43.webp",
+    "category": "أبواب-وبوابات",
+    "alt": "باب أسود بخطوط هندسية ذهبية",
+    "width": 700,
+    "height": 1242,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (38).jpeg",
+    "path": "assets/images/هناجر/الصلاحي-هيكل-هنجر-معدني-قيد-التركيب-38.webp",
+    "category": "هناجر",
+    "alt": "هيكل هنجر معدني قيد التركيب",
+    "width": 1440,
+    "height": 810,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (39).jpeg",
+    "path": "assets/images/هناجر/الصلاحي-هنجر-مفتوح-بواجهة-عريضة-39.webp",
+    "category": "هناجر",
+    "alt": "هنجر مفتوح بواجهة عريضة",
+    "width": 450,
+    "height": 450,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة  (40).jpeg",
+    "path": "assets/images/هناجر/الصلاحي-هنجر-مكسو-بألواح-رمادية-40.webp",
+    "category": "هناجر",
+    "alt": "هنجر مكسو بألواح رمادية",
+    "width": 1440,
+    "height": 1080,
+    "ready": true
+  },
+  {
+    "source": "حداد مكة (1).jpeg",
+    "path": "assets/images/هناجر/الصلاحي-هيكل-سقف-هنجر-من-الداخل-41.webp",
+    "category": "هناجر",
+    "alt": "هيكل سقف هنجر من الداخل",
+    "width": 1440,
+    "height": 1080,
+    "ready": true
+  },
+  {
+    "source": "غلاف.jpeg",
+    "path": "assets/images/غلاف/الصلاحي-حداد-مكة-غلاف-46.webp",
+    "category": "غلاف",
+    "alt": "بوابة حديد مزخرفة أمام منزل بإضاءة مسائية",
+    "width": 1920,
+    "height": 823,
+    "ready": true
+  },
+  {
+    "source": "لوجو.jpeg",
+    "path": "assets/images/هوية/الصلاحي-شعار-الحدادة-47.webp",
+    "category": "هوية",
+    "alt": "شعار الصلاحي بأدوات حدادة ذهبية",
+    "width": 376,
+    "height": 296,
+    "ready": true
+  }
+]
