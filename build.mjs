@@ -41,6 +41,10 @@ const buttons = page => {
 };
 const link = page => `<a href="${url(page.path)}">${esc(page.name)}</a>`;
 const section = (title, markup) => `<section class="wrap section"><h2>${esc(title)}</h2>${markup}</section>`;
+const locationBlock = () => section('موقع الصلاحي على الخريطة', `
+  <p>شاهد الموقع في مكة المكرمة وافتح اتجاهات الوصول من مكانك.</p>
+  <iframe class="location-map" title="موقع الصلاحي في مكة المكرمة على خرائط Google" src="https://maps.google.com/maps?q=21.4434339%2C39.8216352&amp;z=16&amp;output=embed" width="800" height="360" loading="lazy"></iframe>
+  <div class="actions"><a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=21.4434339%2C39.8216352" target="_blank" rel="noopener noreferrer">افتح الموقع على خرائط Google</a></div>`);
 const business = { '@type':'HomeAndConstructionBusiness', name:'الصلاحي لأعمال الحدادة', telephone:'+966569690321', areaServed:{ '@type':'City',name:'مكة المكرمة' }, ...(origin ? { '@id':origin + '/#business', url:origin + '/', logo:absolute('/' + logo.path), image:absolute('/' + hero.path) } : {}) };
 const schema = page => {
   const graph = [business];
@@ -65,7 +69,7 @@ ${origin ? `<meta property="og:image" content="${absolute('/' + social.path)}"><
 <link rel="icon" href="${imgPath(logo)}" type="image/webp"><link rel="stylesheet" href="/style.css">
 ${indexed ? `<script type="application/ld+json">${schema(page)}</script>` : ''}</head>
 <body><a class="skip" href="#main">تخطّ إلى المحتوى</a><header><div class="wrap bar"><a class="brand" href="/"><img src="${imgPath(logo)}" alt="" width="48" height="48"><span>الصلاحي<small>أعمال الحدادة · مكة</small></span></a><nav class="desktop-nav" aria-label="التنقل الرئيسي">${navigation.map(link).join('')}</nav><details class="mobile-menu"><summary>القائمة</summary><nav aria-label="التنقل على الهاتف">${navigation.map(link).join('')}</nav></details></div></header>
-<main id="main">${body}</main><footer class="wrap footer"><strong>الصلاحي لأعمال الحدادة في مكة المكرمة</strong><nav aria-label="روابط التذييل">${navigation.map(link).join('')}</nav><a dir="ltr" href="tel:+966569690321">+966 56 969 0321</a></footer><aside class="dock" aria-label="تواصل سريع">${buttons(page)}</aside></body></html>`;
+<main id="main">${body}${page === home || page === contact ? locationBlock() : ''}</main><footer class="wrap footer"><strong>الصلاحي لأعمال الحدادة في مكة المكرمة</strong><nav aria-label="روابط التذييل">${navigation.map(link).join('')}</nav><a dir="ltr" href="tel:+966569690321">+966 56 969 0321</a></footer><aside class="dock" aria-label="تواصل سريع">${buttons(page)}</aside></body></html>`;
 };
 const heading = page => `<div class="wrap intro"><nav class="crumb" aria-label="مسار الصفحة">${link(home)} ${page.category ? ' / '+link(hub) : ''} / ${esc(page.name)}</nav><h1>${esc(page.h1)}</h1><p>${esc(page.intro || page.description)}</p>${buttons(page)}</div>`;
 const answers = () => `<div class="answers">${questions.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
